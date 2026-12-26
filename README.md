@@ -1,12 +1,17 @@
-# Jon Barrett (Jon A. Barrett) | Agentic AI Agent Engineer
+# Jon Barrett | Agentic AI Agent Engineer
 
 AI Software Engineer & Researcher specializing in agentic AI agent engineering, full-stack AI software development, real-time speech-to-speech AI, conversational AI, and Human-in-the-Loop (HITL) workflows.
 
-## Featured Engineering Portfolio
+## Featured Agentic AI Engineering Portfolio
 
-[Explore My Agentic AI Engineering Proofs of Concept](https://github.com/SEO-GEOAI/agentic-ai-proofs-of-concept)
+Independent, cross-platform AI software engineering proofs of concept addressing enterprise business challenges through multi-agent orchestration, interactive 3D simulations, conversational AI, software development lifecycle (SDLC) automation, and Human-in-the-Loop (HITL) governance.
 
-Functional engineering demonstrations supported by documented testing, evaluations, audits, and benchmarking.
+- [Explore My Agentic AI Engineering Proofs of Concept](https://github.com/SEO-GEOAI/agentic-ai-proofs-of-concept)
+- [Launch My Interactive 3D Smart Manufacturing Digital Twin — OpenAI Codex Cloud](https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/)
+- [Smart Manufacturing and Digital Twin Engineering — Technical Article](https://github.com/SEO-GEOAI/agentic-ai-proofs-of-concept/blob/main/JB-Smart-Manufacturing-v1.0-One-Click/README.md)
+- [Agentic AI Engineering Portfolio — Technical Articles and Video Demonstrations](https://barrettrestore.wixsite.com/jonwebsite/post/jon-barrett-s-agentic-ai-engineering-portfolio-on-github)
+
+Functional software engineering demonstrations supported by documented testing, technical evaluations, audits, benchmarking, and Human-in-the-Loop engineering governance.
 
 ## Core Technical Competencies
 
@@ -21,12 +26,30 @@ Functional engineering demonstrations supported by documented testing, evaluatio
 - Interactive 3D simulations and game development
 - Agentic Experience (AX) and User Experience (UX) Design
 
-## Technologies and Development Tools
+## AI Software Engineering Platforms and Technologies
 
-Python, JavaScript, TypeScript, React, Node.js, Vite, SQLite, WebRTC, Web Speech API, Streamlit, Claude API, Claude Code, Claude Design, Replit, Netlify, GitHub, and Microsoft PowerShell.
+- **OpenAI:** Codex Cloud, ChatGPT, AI-assisted software architecture, agentic AI engineering, prompt engineering, and context engineering.
+- **Google:** Google Antigravity, Gemini, Gemini Workspace Agent, and Google Apps Script.
+- **Anthropic:** Claude, Claude Code, Claude Design, Claude API, and Claude Agent SDK.
+- **GitHub:** GitHub Copilot, GitHub, GitHub Pages, version control, repository integration, and pull request management.
+- **Conversational AI and Voice Technologies:** ElevenLabs, WebRTC, Web Speech API, Web Audio API, speech-to-text (STT), and text-to-speech (TTS).
+- **Full-Stack Software Development:** Python, JavaScript, TypeScript, HTML5, CSS3, React, Node.js, Vite, SQLite, and Streamlit.
+- **Interactive 3D Software Engineering:** Three.js, WebGL, DOM manipulation, digital twin technology, interactive simulations, and game development.
+- **AI Agent Architecture and Integration:** Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), REST APIs, multi-agent orchestration, and workflow automation.
+- **Software Development and Deployment:** Replit, Netlify, Microsoft PowerShell, and browser-based application development.
+- **Software Testing and Quality Assurance:** Playwright, Chromium browser automation, automated end-to-end (E2E) testing, functional testing, regression testing, stress testing, seeded fuzz testing, adversarial testing, benchmarking, and software evaluation.
 
-## Professional Links
 
-- [Portfolio](https://barrettrestore.wixsite.com/jonwebsite)
-- [LinkedIn — Jon Barrett](https://www.linkedin.com/in/jon-barrett-129bb9b)
+## Professional Portfolio, Engineering Demonstrations and Research
+
+- [Agentic AI Agent Engineering Proofs of Concept — GitHub](https://github.com/SEO-GEOAI/agentic-ai-proofs-of-concept)
+- [Live Interactive Agentic AI Software Demonstrations — GitHub Pages](https://seo-geoai.github.io/agentic-ai-proofs-of-concept/)
+- [Agentic AI Engineering Portfolio — Technical Articles and Video Demonstrations](https://barrettrestore.wixsite.com/jonwebsite/post/jon-barrett-s-agentic-ai-engineering-portfolio-on-github)
+- [Professional Portfolio — Jon Barrett](https://barrettrestore.wixsite.com/jonwebsite)
+- [Agentic AI Engineering for Supply Chain and Multimodal Logistics — 3D Simulation](https://youtu.be/24S6ZtN2Jv0)
+- [Interactive 3D and AI Software Engineering Demonstrations — Vimeo](https://vimeo.com/1257212871)
+- [LinkedIn — Professional Experience and Credentials](https://www.linkedin.com/in/jon-barrett-129bb9b/)
+- [Professional Certifications and Verified Training Credentials](https://www.linkedin.com/in/jon-barrett-129bb9b/details/certifications/)
 - [Google Scholar — Research and Publications](https://scholar.google.com/citations?hl=en&user=BcLad_kAAAAJ)
+- [SSRN — Generative Engine Optimization Research](https://doi.org/10.2139/ssrn.6439198)
+
