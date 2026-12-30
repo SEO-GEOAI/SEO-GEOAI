@@ -30,19 +30,7 @@ Functional software engineering demonstrations supported by documented testing, 
 
 Illustrative architecture for governed conversational AI and agentic AI workflows.
 
-```mermaid
-graph LR
-    A[Voice or Text] --> B[Conversational AI]
-    B --> C[Orchestration]
-    C --> D[AI Agents]
-    D --> E[Evaluation]
-    E --> F{HITL Review}
-    F -->|Approved| G[Execute]
-    F -->|Not Required| G
-    F -->|Denied| H[Stop and Log]
-    G --> I[Audit and Report]
-    H --> I
-```
+![Agentic AI Engineering Architecture](agentic-ai-engineering-workflow.gif)
 
 ---
 
