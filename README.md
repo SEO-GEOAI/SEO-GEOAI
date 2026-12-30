@@ -32,17 +32,16 @@ Illustrative architecture for governed conversational AI and agentic AI workflow
 
 ```mermaid
 graph LR
-    A[Human Voice or Text Input] --> B[Conversational AI]
-    B --> C[Agentic AI Orchestration]
-    C --> D[Specialized AI Agents]
-    D --> E[Evaluation and Validation]
-    E --> F{Human Authorization Required?}
-    F -->|Yes| G{Approve or Deny}
-    F -->|No| H[Permitted Execution]
-    G -->|Approved| H
-    G -->|Denied| I[Stop and Record Decision]
-    H --> J[Audit and Executive Reporting]
-    I --> J
+    A[Voice or Text] --> B[Conversational AI]
+    B --> C[Orchestration]
+    C --> D[AI Agents]
+    D --> E[Evaluation]
+    E --> F{HITL Review}
+    F -->|Approved| G[Execute]
+    F -->|Not Required| G
+    F -->|Denied| H[Stop and Log]
+    G --> I[Audit and Report]
+    H --> I
 ```
 
 ---
