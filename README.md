@@ -31,7 +31,7 @@ Functional software engineering demonstrations supported by documented testing, 
 Illustrative architecture for governed conversational AI and agentic AI workflows.
 
 ```mermaid
-graph TD
+graph LR
     A[Human Voice or Text Input] --> B[Conversational AI]
     B --> C[Agentic AI Orchestration]
     C --> D[Specialized AI Agents]
